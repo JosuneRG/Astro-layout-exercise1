@@ -1,0 +1,79 @@
+/* =========================
+   COMPONENT B
+========================= */
+
+.component-b {
+  margin-top: 160px;
+  text-align: center;
+}
+
+.component-b__title {
+  margin-bottom: 60px;
+}
+
+/* =========================
+   WRAPPER
+========================= */
+
+.component-b__wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+  width: 584px;
+  height: 311px;
+  background: #000;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  max-width: 90vw;
+}
+
+/* =========================
+   HEADER (LOGO)
+========================= */
+
+.card__header {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.card__logo {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.card__content {
+  position: absolute;
+  bottom: 28px;
+  left: 28px;
+}
+
+.card__text {
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(
+    to bottom,
+    #F58DD7 0%,
+    #F58DD7 50%,
+    #2D9F66 60%,
+    #2D9F66 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
