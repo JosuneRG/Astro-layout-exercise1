@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Astro Starter Kit: Minimal
 
 ```sh
@@ -41,3 +42,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+=======
+# Astro-layout-exercise1
+Frontend layout built with Astro, focusing on CSS architecture, reusable components and progressive enhancement.
+>>>>>>> 6a9935959a332915f4939f78458bb076cde9a2fa
